@@ -1,0 +1,10 @@
+insightface
+opencv-python
+numpy
+scikit-learn
+onnxruntime
+ultralytics
+torch
+transformers
+Pillow
+faiss
